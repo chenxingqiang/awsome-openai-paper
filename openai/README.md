@@ -2,12 +2,6 @@
 
 Part of the [lab paper index](../README.md).
 
-## Author relate to OpenAI
-
-
-
-## openai paper searching
-
 Entries after March 17, 2023 were added on December 7, 2026 from the [OpenAI research index](https://openai.com/research/index/). Publication, research, science, and milestone posts are listed whether or not they link a separate PDF. That includes product announcements OpenAI filed in those categories, such as Hello GPT-4o and GPT-4.1. Safety and release posts are listed only when they link a paper or system card, with two research notes kept because the post itself is the writeup: Learning to reason with LLMs, and Introducing Superalignment. `paper_link` is the Read paper link on that post. When a post links more than one PDF, the links are separated by `;`.
 
 
