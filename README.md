@@ -1,35 +1,41 @@
-# 实验室论文索引
+# Papers from OpenAI, Anthropic, and DeepSeek
 
-OpenAI、Anthropic、DeepSeek 的公开研究帖和论文。每条都对过实验室自己的研究页、系统卡，或官方代码仓库给出的 arXiv。核对日期是 2026 年 12 月 7 日。
+A checked reading list for three labs that publish faster than most of us can read. Every row comes from the lab's own research page, a system card, or an official repository that names the arXiv paper. Nothing here is filled in from memory.
 
-| 实验室 | 索引 | 机器可读表 | 规模 |
+Last checked: December 7, 2026.
+
+## Start here
+
+| Lab | The list | The spreadsheet | What you will find |
 | --- | --- | --- | --- |
-| OpenAI | [openai/README.md](openai/README.md) | [openai/data/openai_all_papers.csv](openai/data/openai_all_papers.csv) | 315 条，其中 199 条有论文或系统卡链接 |
-| Anthropic | [anthropic/README.md](anthropic/README.md) | [anthropic/data/anthropic_papers.csv](anthropic/data/anthropic_papers.csv) | 223 篇研究帖（58 篇有论文链接）和 23 份系统卡 |
-| DeepSeek | [deepseek/README.md](deepseek/README.md) | [deepseek/data/deepseek_papers.csv](deepseek/data/deepseek_papers.csv) | 27 篇 arXiv 论文 |
+| OpenAI | [openai/README.md](openai/README.md) | [openai/data/openai_all_papers.csv](openai/data/openai_all_papers.csv) | 315 posts, 199 of them with a paper or system card |
+| Anthropic | [anthropic/README.md](anthropic/README.md) | [anthropic/data/anthropic_papers.csv](anthropic/data/anthropic_papers.csv) | 223 research posts (58 with a paper link) and 23 system cards |
+| DeepSeek | [deepseek/README.md](deepseek/README.md) | [deepseek/data/deepseek_papers.csv](deepseek/data/deepseek_papers.csv) | 27 arXiv papers, with code when the lab published it |
 
-只带论文链接的 OpenAI 清单在 [openai/LATEST_OPENAI_PAPERS.md](openai/LATEST_OPENAI_PAPERS.md)。书目说明在 [openai/COMPLETE_OPENAI_BIBLIOGRAPHY.md](openai/COMPLETE_OPENAI_BIBLIOGRAPHY.md)。
+If you only want OpenAI entries that link a paper, open [openai/LATEST_OPENAI_PAPERS.md](openai/LATEST_OPENAI_PAPERS.md). The longer bibliography notes live in [openai/COMPLETE_OPENAI_BIBLIOGRAPHY.md](openai/COMPLETE_OPENAI_BIBLIOGRAPHY.md).
 
-## 目录
+## Where things live
 
 ```
-openai/        OpenAI 研究索引、分类表和统计图
-anthropic/     Anthropic 研究帖和系统卡
-deepseek/      DeepSeek 论文和对应代码仓库
-paper_with_code/  旧的抓取辅助脚本
+openai/           research index, category tables, and charts
+anthropic/        research posts and system cards
+deepseek/         papers and the repositories that ship them
+paper_with_code/  older helper scripts
 ```
 
-## 链接怎么读
+## How a link earns its place
 
-`paper_link` 只记帖子上的 “Read the paper”，或官方仓库标出的论文地址。正文里引用的其他论文不写进这一列。同一格有多篇 PDF 时，用 `;` 分开。
+`paper_link` is deliberately narrow. It is the “Read the paper” button on the post, or the arXiv URL an official repository calls the paper. Citations inside the article stay in the article. When one post points at two PDFs, both links share the cell, separated by `;`.
 
-- OpenAI：2023 年 3 月 17 日之后的帖子来自 [research index](https://openai.com/research/index/)。publication、research、science、milestone 都会列出，包括没有单独 PDF 的产品发布。safety 和 release 只在有论文或系统卡时列入。
-- Anthropic：研究帖来自 [anthropic.com/research](https://www.anthropic.com/research)。系统卡来自 [系统卡索引](https://www.anthropic.com/system-cards)。只写到月份的卡不补具体日期。
-- DeepSeek：作者列表里有 DeepSeek-AI，或者 [deepseek-ai](https://github.com/deepseek-ai) 的仓库把该 arXiv 标成论文。
+- **OpenAI.** Posts after March 17, 2023 come from the [research index](https://openai.com/research/index/). Publication, research, science, and milestone posts are listed even when they have no separate PDF, including product announcements the lab filed there. Safety and release posts appear only when they link a paper or a system card.
+- **Anthropic.** Research posts come from [anthropic.com/research](https://www.anthropic.com/research). System cards come from the [system card index](https://www.anthropic.com/system-cards). A card dated only by month stays dated by month.
+- **DeepSeek.** A paper is included when arXiv lists DeepSeek-AI as an author, or when a repository in the [deepseek-ai](https://github.com/deepseek-ai) organization names that arXiv id as the paper.
 
-## 最近的论文
+## A few worth opening first
 
-| 日期 | 实验室 | 论文 |
+Not a ranking. Just a handful that show what each lab has put out recently, plus one older paper that still explains a lot.
+
+| Date | Lab | Paper |
 | --- | --- | --- |
 | 2026-11-24 | OpenAI | [GPT-6 models demonstrate intrinsic protein-design capabilities](https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf) |
 | 2026-11-20 | OpenAI | [MedChemBench](https://cdn.openai.com/pdf/09c4ec60-a32e-4652-837b-1811368a3bb0/medchembench-paper.pdf) |
