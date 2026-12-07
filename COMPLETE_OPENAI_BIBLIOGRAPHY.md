@@ -111,11 +111,10 @@ This document provides a comprehensive catalog of all OpenAI research papers, te
    - Key Innovation: Chain-of-thought reasoning with deliberative alignment
    - [arXiv Link](https://arxiv.org/abs/2412.16720)
 
-4. **OpenAI o3 System Card** (2024)
+4. **OpenAI o3 and o4-mini System Card** (April 16, 2025)
    - Authors: OpenAI
    - Type: System Card
-   - Key Innovation: Advanced reasoning capabilities
-   - [PDF Link](https://openai.com/research/o3-system-card)
+   - [Post](https://openai.com/index/o3-o4-mini-system-card/)
 
 ## Video Generation
 
@@ -125,35 +124,46 @@ This document provides a comprehensive catalog of all OpenAI research papers, te
    - Type: Technical Report
    - Model: Sora
    - Key Innovation: Text-to-video generation with temporal consistency
-   - [Link](https://openai.com/research/video-generation-models)
+   - [Post](https://openai.com/index/video-generation-models-as-world-simulators/)
 
-## Advanced Research
+## Papers added for 2023–2026
 
-### 2024 Research Papers
-1. **Deliberative Alignment in Large Language Models**
-   - Authors: OpenAI
-   - Type: Research Paper
-   - Key Innovation: Advanced safety alignment techniques
-   - [Link](https://openai.com/research/deliberative-alignment)
+The research index after March 17, 2023 is in `README.md`, `LATEST_OPENAI_PAPERS.md`, and `openai/data/openai_all_papers.csv`. Counts below are posts added from the OpenAI research index on December 7, 2026. Posts with a separate paper are those whose page links an arXiv abstract or a PDF.
 
-2. **GPT-4.1 Technical Report**
-   - Authors: OpenAI
-   - Type: Research Paper
-   - arXiv: 2504.17621
-   - Key Innovation: Enhanced long-context capabilities (1M tokens)
-   - [arXiv Link](https://arxiv.org/abs/2504.17621)
+| Year | Research-index posts added | Of which link a paper or system-card PDF |
+|------|----------------------------|------------------------------------------|
+| 2023 (after March 17) | 11 | 8 |
+| 2024 | 25 | 16 |
+| 2025 | 53 | 32 |
+| 2026 (through November 24) | 66 | 21 |
 
-## Publication Statistics
+Landmark papers and system cards, with the link printed on the OpenAI post:
 
-| Year | Papers | Key Models | Total Parameters |
-|------|--------|------------|------------------|
-| 2018 | 1 | GPT-1 | 117M |
-| 2019 | 1 | GPT-2 | 1.5B |
-| 2020 | 2 | GPT-3, DALL-E v1 | 175B + 12B |
-| 2021 | 1 | CLIP | - |
-| 2022 | 3 | InstructGPT, DALL-E 2, Whisper | 1.3B + - + 1.5B |
-| 2023 | 4 | GPT-4, DALL-E 3, GPT-4V | - |
-| 2024 | 6 | GPT-4o, o1, o3, Sora, GPT-4.1 | - |
+1. **Let's Verify Step by Step** (May 31, 2023) — [arXiv:2305.20050](https://arxiv.org/abs/2305.20050)
+2. **DALL·E 3** (September 20, 2023) — [PDF](https://cdn.openai.com/papers/dall-e-3.pdf)
+3. **Weak-to-strong generalization** (December 14, 2023) — [PDF](https://cdn.openai.com/papers/weak-to-strong-generalization.pdf)
+4. **Video generation models as world simulators** (February 15, 2024) — [Post](https://openai.com/index/video-generation-models-as-world-simulators/)
+5. **The Instruction Hierarchy** (April 19, 2024) — [arXiv:2404.13208](https://arxiv.org/abs/2404.13208)
+6. **Consistency Models** (June 20, 2024) — [arXiv:2303.01469](https://arxiv.org/abs/2303.01469)
+7. **LLM Critics Help Catch LLM Bugs** (June 27, 2024) — [arXiv:2407.00215](https://arxiv.org/abs/2407.00215)
+8. **Prover-Verifier Games** (July 17, 2024) — [arXiv:2407.13692](https://arxiv.org/abs/2407.13692)
+9. **GPT-4o System Card** (August 8, 2024) — [PDF](https://cdn.openai.com/gpt-4o-system-card.pdf)
+10. **Learning to reason with LLMs** (September 12, 2024) — [Post](https://openai.com/index/learning-to-reason-with-llms/)
+11. **MLE-bench** (October 10, 2024) — [arXiv:2410.07095](https://arxiv.org/abs/2410.07095)
+12. **SimpleQA / Measuring short-form factuality** (October 30, 2024) — [arXiv:2411.04368](https://arxiv.org/abs/2411.04368)
+13. **Deliberative alignment** (December 20, 2024) — [arXiv:2412.16339](https://arxiv.org/abs/2412.16339)
+14. **OpenAI o1 System Card** (December 5, 2024 update) — [PDF](https://cdn.openai.com/o1-system-card-20241205.pdf)
+15. **OpenAI o3-mini System Card** (January 31, 2025) — [PDF](https://cdn.openai.com/o3-mini-system-card-feb10.pdf)
+16. **OpenAI o3 and o4-mini System Card** (April 16, 2025) — [Post](https://openai.com/index/o3-o4-mini-system-card/)
+17. **PaperBench** (April 2, 2025) — [arXiv:2504.01848](https://arxiv.org/abs/2504.01848)
+18. **BrowseComp** (April 10, 2025) — [arXiv:2504.12516](https://arxiv.org/abs/2504.12516)
+19. **HealthBench** (May 12, 2025) — [PDF](https://cdn.openai.com/pdf/bd7a39d5-9e9f-47b3-903c-8b847ca650c7/healthbench_paper.pdf)
+20. **gpt-oss-120b & gpt-oss-20b Model Card** (August 5, 2025) — [arXiv:2508.10925](https://arxiv.org/abs/2508.10925)
+21. **GPT-5 System Card** (August 7, 2025) — [arXiv:2601.03267](https://arxiv.org/abs/2601.03267)
+22. **Why language models hallucinate** (September 5, 2025) — [arXiv:2509.04664](https://arxiv.org/abs/2509.04664)
+23. **GDPval** (September 25, 2025) — [arXiv:2510.04374](https://arxiv.org/abs/2510.04374)
+
+GPT-4.1 was announced on April 14, 2025 at [openai.com/index/gpt-4-1](https://openai.com/index/gpt-4-1/). That post does not link a separate technical report.
 
 ## Access Methods
 
@@ -179,4 +189,4 @@ Use these search queries to find additional papers:
 4. **Twitter**: Follow @OpenAI for latest announcements
 5. **GitHub**: Watch OpenAI repositories for new releases
 
-Last Updated: December 2024
+Last Updated: December 7, 2026

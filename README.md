@@ -5,9 +5,166 @@
 
 ## openai paper searching
 
+Entries after March 17, 2023 were added on December 7, 2026 from the [OpenAI research index](https://openai.com/research/index/). Publication, research, science, and milestone posts are listed whether or not they link a separate PDF. That includes product announcements OpenAI filed in those categories, such as Hello GPT-4o and GPT-4.1. Safety and release posts are listed only when they link a paper or system card, with two research notes kept because the post itself is the writeup: Learning to reason with LLMs, and Introducing Superalignment. `paper_link` is the Read paper link on that post. When a post links more than one PDF, the links are separated by `;`.
+
 
 | date_published 	| **blog_name** 	| **blog_link** 	| **paper_link** 	|
 |---	|---	|---	|---	|
+| **November 24, 2026** 	| Searching for distant planets with Astra 	| https://openai.com/index/searching-for-distant-planets-with-astra/ 	|  	|
+| **November 24, 2026** 	| GPT-6 models demonstrate intrinsic protein-design capabilities 	| https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/ 	| https://cdn.openai.com/pdf/gpt-6-a-universal-foundation-model-for-protein-biology.pdf 	|
+| **November 22, 2026** 	| Perplexity and Intelligence 	| https://openai.com/index/perplexity-and-intelligence/ 	|  	|
+| **November 20, 2026** 	| Can AI help scientists identify promising drug candidates? 	| https://openai.com/index/introducing-medchembench/ 	| https://cdn.openai.com/pdf/09c4ec60-a32e-4652-837b-1811368a3bb0/medchembench-paper.pdf 	|
+| **November 18, 2026** 	| Research acceleration: The jagged frontier 	| https://openai.com/index/research-acceleration-jagged-frontier/ 	|  	|
+| **November 18, 2026** 	| Advancing chip design with OpenAI models 	| https://openai.com/index/advancing-chip-design-with-our-models/ 	|  	|
+| **November 17, 2026** 	| Introducing GPT-6 Sol and Luna 	| https://openai.com/index/introducing-gpt-6-sol-and-luna/ 	|  	|
+| **November 17, 2026** 	| GPT-6 Astra: A new generation of intelligence 	| https://openai.com/index/gpt-6-astra/ 	|  	|
+| **November 16, 2026** 	| Science at the Frontier: How scientists use ChatGPT 	| https://openai.com/index/science-at-the-frontier/ 	| https://cdn.openai.com/pdf/28615567-15d1-4e4c-907e-f837a1f2b2f4/Science%20at%20the%20Frontier-%20How%20Scientists%20Use%20ChatGPT.pdf ; https://cdn.openai.com/pdf/0e4b2466-0be0-4326-8bf7-117d809e14d2/Science%20at%20the%20Frontier.pdf 	|
+| **November 16, 2026** 	| Broadening access to AI for scientists 	| https://openai.com/index/expanding-chatgpt-for-academic-researchers/ 	|  	|
+| **November 15, 2026** 	| Our new blog for science 	| https://openai.com/index/our-new-blog-for-science/ 	|  	|
+| **November 15, 2026** 	| A step toward defining the Standard Model on a lattice 	| https://openai.com/index/step-toward-defining-the-standard-model/ 	| https://arxiv.org/abs/2610.09093 	|
+| **November 6, 2026** 	| Measuring how AI agents handle everyday wet-lab science 	| https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/ 	|  	|
+| **November 4, 2026** 	| A thousand fewer paths to root 	| https://openai.com/index/a-thousand-fewer-paths-to-root/ 	|  	|
+| **November 3, 2026** 	| Accelerating engineering for the physical world 	| https://openai.com/index/accelerating-engineering-for-the-physical-world/ 	|  	|
+| **November 2, 2026** 	| LifeVal 	| https://openai.com/index/lifeval/ 	| https://arxiv.org/abs/2611.06687 	|
+| **October 29, 2026** 	| How we detect frontier model misalignment 	| https://openai.com/index/how-we-detect-frontier-model-misalignment/ 	|  	|
+| **October 26, 2026** 	| Working with academic communities to build scientific understanding 	| https://openai.com/index/building-scientific-understanding-with-academic-communities/ 	|  	|
+| **October 26, 2026** 	| ChatGPT’s expanding world of work 	| https://openai.com/index/chatgpt-expanding-world-of-work/ 	|  	|
+| **October 23, 2026** 	| Securing our frontier model training environment 	| https://openai.com/index/securing-our-frontier-model-training-environment/ 	|  	|
+| **October 21, 2026** 	| Using thousands of AI agents to uncover new leads in biological data 	| https://openai.com/index/scaling-ai-research-for-complex-biological-data/ 	|  	|
+| **October 19, 2026** 	| Advancing coding in low‑resource programming languages 	| https://openai.com/index/low-resource-programming-languages/ 	|  	|
+| **October 15, 2026** 	| Bringing GPT-Rosalind to academic research labs 	| https://openai.com/index/introducing-the-rosalind-academic-plan/ 	|  	|
+| **October 6, 2026** 	| Sharing AI progress in mathematics 	| https://openai.com/index/sharing-ai-progress-in-mathematics/ 	|  	|
+| **October 6, 2026** 	| Advancing computer use with Ironclad 	| https://openai.com/index/advancing-computer-use-with-ironclad/ 	|  	|
+| **September 23, 2026** 	| Introducing MentalHealthBench 	| https://openai.com/index/introducing-mentalhealthbench/ 	| https://cdn.openai.com/ctf-cdn/MentalHealthBench_A_Comprehensive_Benchmark_of_AI_Capabilities_in_Realistic_Mental_Health_Conversations.pdf 	|
+| **September 16, 2026** 	| Our framework for reporting model misalignment 	| https://openai.com/index/model-misalignment-reporting-framework/ 	|  	|
+| **September 8, 2026** 	| On the Navier–Stokes Millennium Prize Problem 	| https://openai.com/index/navier-stokes-solution/ 	| https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf 	|
+| **September 6, 2026** 	| Research acceleration: The view inside OpenAI 	| https://openai.com/index/research-acceleration-view-inside-openai/ 	|  	|
+| **September 6, 2026** 	| An Alien Mind 	| https://openai.com/index/an-alien-mind/ 	|  	|
+| **August 18, 2026** 	| Pacing model development in an era of cyber-critical capabilities 	| https://openai.com/index/pacing-model-development-cyber-capabilities/ 	|  	|
+| **August 1, 2026** 	| Ten advances in mathematics and theoretical computer science 	| https://openai.com/index/ten-advances-in-mathematics/ 	| https://cdn.openai.com/pdf/ten-proofs-oai.pdf ; https://cdn.openai.com/pdf/reasoning-walkthroughs.pdf 	|
+| **July 29, 2026** 	| How enabling two settings tripled our scores on the ARC-AGI-3 benchmark 	| https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores/ 	|  	|
+| **July 29, 2026** 	| Accelerating scientific discovery with ChatGPT for Academic Researchers 	| https://openai.com/index/chatgpt-for-academic-researchers/ 	|  	|
+| **July 28, 2026** 	| Scientific computing in the age of agentic AI 	| https://openai.com/index/scientific-computing-agentic-ai/ 	| https://cdn.openai.com/pdf/scientific-computing-in-the-age-of-agentic-ai-an-exploratory-field-report.pdf 	|
+| **July 15, 2026** 	| GPT-Red: Unlocking Self-Improvement for Robustness 	| https://openai.com/index/unlocking-self-improvement-gpt-red/ 	| https://cdn.openai.com/pdf/gpt-red-automated-red-teaming-via-self-play-at-scale.pdf 	|
+| **July 8, 2026** 	| Separating signal from noise in coding evaluations 	| https://openai.com/index/separating-signal-from-noise-coding-evaluations/ 	|  	|
+| **June 30, 2026** 	| Introducing GeneBench-Pro 	| https://openai.com/index/introducing-genebench-pro/ 	|  	|
+| **June 17, 2026** 	| Introducing LifeSciBench 	| https://openai.com/index/introducing-life-sci-bench/ 	| https://cdn.openai.com/pdf/b4299379-0a97-4ffa-8b9b-c3fbb299caa9/lifescibench_preprint.pdf 	|
+| **June 16, 2026** 	| Predicting model behavior before release by simulating deployment 	| https://openai.com/index/deployment-simulation/ 	| https://arxiv.org/abs/2607.07184 	|
+| **June 4, 2026** 	| Dreaming: Better memory for a more helpful ChatGPT 	| https://openai.com/index/chatgpt-memory-dreaming/ 	|  	|
+| **June 3, 2026** 	| Introducing GPT-Rosalind-5.5 	| https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/ 	|  	|
+| **May 29, 2026** 	| Strengthening societal resilience with Rosalind Biodefense 	| https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense/ 	|  	|
+| **May 20, 2026** 	| An OpenAI model has disproved a central conjecture in discrete geometry 	| https://openai.com/index/model-disproves-discrete-geometry-conjecture/ 	| https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf ; https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-remarks.pdf 	|
+| **May 12, 2026** 	| What Parameter Golf taught us about AI-assisted research 	| https://openai.com/index/what-parameter-golf-taught-us/ 	|  	|
+| **May 5, 2026** 	| GPT-5.5 Instant System Card 	| https://openai.com/index/gpt-5-5-instant-system-card/ 	|  	|
+| **April 29, 2026** 	| Where the goblins came from 	| https://openai.com/index/where-the-goblins-came-from/ 	|  	|
+| **April 26, 2026** 	| Sora: Creating video from text 	| https://openai.com/index/sora/ 	|  	|
+| **April 23, 2026** 	| GPT-5.5 System Card 	| https://openai.com/index/gpt-5-5-system-card/ 	|  	|
+| **April 22, 2026** 	| Introducing OpenAI Privacy Filter 	| https://openai.com/index/introducing-openai-privacy-filter/ 	|  	|
+| **April 16, 2026** 	| Introducing GPT-Rosalind for life sciences research 	| https://openai.com/index/introducing-gpt-rosalind/ 	|  	|
+| **March 25, 2026** 	| Inside our approach to the Model Spec 	| https://openai.com/index/our-approach-to-the-model-spec/ 	|  	|
+| **March 19, 2026** 	| How we monitor internal coding agents for misalignment 	| https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/ 	|  	|
+| **March 10, 2026** 	| Improving instruction hierarchy in frontier LLMs 	| https://openai.com/index/instruction-hierarchy-challenge/ 	| https://arxiv.org/abs/2603.10521 	|
+| **March 5, 2026** 	| Reasoning models struggle to control their chains of thought, and that’s good 	| https://openai.com/index/reasoning-models-chain-of-thought-controllability/ 	| https://arxiv.org/abs/2603.05706 	|
+| **March 5, 2026** 	| GPT-5.4 Thinking System Card 	| https://openai.com/index/gpt-5-4-thinking-system-card/ 	|  	|
+| **March 4, 2026** 	| Extending single-minus amplitudes to gravitons 	| https://openai.com/index/extending-single-minus-amplitudes-to-gravitons/ 	| https://cdn.openai.com/pdf/graviton.pdf 	|
+| **March 3, 2026** 	| GPT-5.3 Instant System Card 	| https://openai.com/index/gpt-5-3-instant-system-card/ 	|  	|
+| **February 23, 2026** 	| Why we no longer evaluate SWE-bench Verified 	| https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/ 	|  	|
+| **February 20, 2026** 	| Our First Proof submissions 	| https://openai.com/index/first-proof-submissions/ 	| https://cdn.openai.com/pdf/26177a73-3b75-4828-8c91-e8f1cf27aaa0/oai_first_proof.pdf 	|
+| **February 19, 2026** 	| Advancing independent research on AI alignment 	| https://openai.com/index/advancing-independent-research-ai-alignment/ 	|  	|
+| **February 18, 2026** 	| Introducing EVMbench 	| https://openai.com/index/introducing-evmbench/ 	| https://cdn.openai.com/evmbench/evmbench.pdf 	|
+| **February 13, 2026** 	| Scaling social science research 	| https://openai.com/index/scaling-social-science-research/ 	| https://cdn.openai.com/pdf/7517a586-5bfa-4b87-bd3d-6ea0e9e844c7/GPT-as-a-measurement-tool.pdf 	|
+| **February 13, 2026** 	| GPT-5.2 derives a new result in theoretical physics 	| https://openai.com/index/new-result-theoretical-physics/ 	| https://arxiv.org/abs/2602.12176 	|
+| **February 5, 2026** 	| GPT-5.3-Codex System Card 	| https://openai.com/index/gpt-5-3-codex-system-card/ 	|  	|
+| **February 5, 2026** 	| GPT-5 lowers the cost of cell-free protein synthesis 	| https://openai.com/index/gpt-5-lowers-protein-synthesis-cost/ 	| https://cdn.openai.com/pdf/5a12a3bc-96b7-4e07-9386-db6ee5bb2ed9/using-a-gpt-5-driven-autonomous-lab-to-optimize-the-cost-and-titer-of-cell-free-protein-synthesis.pdf 	|
+| **December 18, 2025** 	| Evaluating chain-of-thought monitorability 	| https://openai.com/index/evaluating-chain-of-thought-monitorability/ 	| https://arxiv.org/abs/2512.18311 	|
+| **December 18, 2025** 	| Addendum to GPT-5.2 System Card: GPT-5.2-Codex 	| https://openai.com/index/gpt-5-2-codex-system-card/ 	|  	|
+| **December 16, 2025** 	| Measuring AI’s capability to accelerate biological research in the wet lab 	| https://openai.com/index/accelerating-biological-research-in-the-wet-lab/ 	|  	|
+| **December 16, 2025** 	| Evaluating AI’s ability to perform scientific research tasks 	| https://openai.com/index/frontierscience/ 	| https://cdn.openai.com/pdf/2fcd284c-b468-4c21-8ee0-7a783933efcc/frontierscience-paper.pdf 	|
+| **December 11, 2025** 	| Update to GPT-5 System Card: GPT-5.2 	| https://openai.com/index/gpt-5-system-card-update-gpt-5-2/ 	|  	|
+| **December 11, 2025** 	| Advancing science and math with GPT-5.2 	| https://openai.com/index/gpt-5-2-for-science-and-math/ 	| https://cdn.openai.com/pdf/a3f3f76c-98bd-47a5-888f-c52c932a8942/colt-monotonicity-problem.pdf 	|
+| **December 8, 2025** 	| The state of enterprise AI 	| https://openai.com/index/the-state-of-enterprise-ai-2025-report/ 	| https://cdn.openai.com/pdf/7ef17d82-96bf-4dd1-9df2-228f7f377a29/the-state-of-enterprise-ai_2025-report.pdf 	|
+| **December 3, 2025** 	| How confessions can keep language models honest 	| https://openai.com/index/how-confessions-can-keep-language-models-honest/ 	| https://arxiv.org/abs/2512.08093 	|
+| **November 20, 2025** 	| Early experiments in accelerating science with GPT-5 	| https://openai.com/index/accelerating-science-gpt-5/ 	| https://cdn.openai.com/pdf/4a25f921-e4e0-479a-9b38-5367b47e8fd0/early-science-acceleration-experiments-with-gpt-5.pdf 	|
+| **November 19, 2025** 	| How evals drive the next chapter in AI for businesses 	| https://openai.com/index/evals-drive-next-chapter-of-ai/ 	|  	|
+| **November 19, 2025** 	| GPT-5.1-Codex-Max System Card 	| https://openai.com/index/gpt-5-1-codex-max-system-card/ 	|  	|
+| **November 13, 2025** 	| Understanding neural networks through sparse circuits 	| https://openai.com/index/understanding-neural-networks-through-sparse-circuits/ 	| https://arxiv.org/abs/2511.13653 	|
+| **November 12, 2025** 	| GPT-5.1 Instant and GPT-5.1 Thinking System Card Addendum 	| https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1/ 	|  	|
+| **November 3, 2025** 	| Introducing IndQA 	| https://openai.com/index/introducing-indqa/ 	|  	|
+| **October 30, 2025** 	| Introducing Aardvark: OpenAI’s agentic security researcher 	| https://openai.com/index/introducing-aardvark/ 	|  	|
+| **October 29, 2025** 	| gpt-oss-safeguard technical report 	| https://openai.com/index/gpt-oss-safeguard-technical-report/ 	| https://cdn.openai.com/pdf/08b7dee4-8bc6-4955-a219-7793fb69090c/Technical_report__Research_Preview_of_gpt_oss_safeguard.pdf 	|
+| **October 27, 2025** 	| Addendum to GPT-5 System Card: Sensitive conversations 	| https://openai.com/index/gpt-5-system-card-sensitive-conversations/ 	|  	|
+| **October 9, 2025** 	| Defining and evaluating political bias in LLMs 	| https://openai.com/index/defining-and-evaluating-political-bias-in-llms/ 	|  	|
+| **September 30, 2025** 	| Sora 2 is here 	| https://openai.com/index/sora-2/ 	|  	|
+| **September 30, 2025** 	| Sora 2 System Card 	| https://openai.com/index/sora-2-system-card/ 	|  	|
+| **September 25, 2025** 	| Measuring the performance of our models on real-world tasks 	| https://openai.com/index/gdpval/ 	| https://arxiv.org/abs/2510.04374 	|
+| **September 17, 2025** 	| Detecting and reducing scheming in AI models 	| https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/ 	|  	|
+| **September 15, 2025** 	| How people are using ChatGPT 	| https://openai.com/index/how-people-are-using-chatgpt/ 	|  	|
+| **September 15, 2025** 	| Addendum to GPT-5 system card: GPT-5-Codex 	| https://openai.com/index/gpt-5-system-card-addendum-gpt-5-codex/ 	| https://cdn.openai.com/pdf/97cc5669-7a25-4e63-b15f-5fd5bdc4d149/gpt-5-codex-system-card.pdf 	|
+| **September 5, 2025** 	| Why language models hallucinate 	| https://openai.com/index/why-language-models-hallucinate/ 	| https://arxiv.org/abs/2509.04664 	|
+| **August 27, 2025** 	| Collective alignment: public input on our Model Spec 	| https://openai.com/index/collective-alignment-aug-2025-updates/ 	|  	|
+| **August 22, 2025** 	| Accelerating life sciences research 	| https://openai.com/index/accelerating-life-sciences-research-with-retro-biosciences/ 	|  	|
+| **August 7, 2025** 	| GPT-5 System Card 	| https://openai.com/index/gpt-5-system-card/ 	| https://arxiv.org/abs/2601.03267 	|
+| **August 7, 2025** 	| From hard refusals to safe-completions: toward output-centric safety training 	| https://openai.com/index/gpt-5-safe-completions/ 	| https://cdn.openai.com/pdf/be60c07b-6bc2-4f54-bcee-4141e1d6c69a/gpt-5-safe_completions.pdf 	|
+| **August 5, 2025** 	| gpt-oss-120b & gpt-oss-20b Model Card 	| https://openai.com/index/gpt-oss-model-card/ 	| https://arxiv.org/abs/2508.10925 	|
+| **August 5, 2025** 	| Introducing gpt-oss 	| https://openai.com/index/introducing-gpt-oss/ 	| https://arxiv.org/abs/2508.10925 	|
+| **August 5, 2025** 	| Estimating worst case frontier risks of open weight LLMs 	| https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms/ 	| https://cdn.openai.com/pdf/231bf018-659a-494d-976c-2efdfc72b652/oai_gpt-oss_Model_Safety.pdf 	|
+| **July 22, 2025** 	| Pioneering an AI clinical copilot with Penda Health 	| https://openai.com/index/ai-clinical-copilot-penda-health/ 	| https://cdn.openai.com/pdf/a794887b-5a77-4207-bb62-e52c900463f1/penda_paper.pdf 	|
+| **July 17, 2025** 	| ChatGPT agent System Card 	| https://openai.com/index/chatgpt-agent-system-card/ 	|  	|
+| **June 18, 2025** 	| Toward understanding and preventing misalignment generalization 	| https://openai.com/index/emergent-misalignment/ 	| https://www.arxiv.org/abs/2506.19823 	|
+| **May 23, 2025** 	| Addendum to OpenAI o3 and o4-mini system card: OpenAI o3 Operator 	| https://openai.com/index/o3-o4-mini-system-card-addendum-operator-o3/ 	| https://cdn.openai.com/pdf/4375e605-f9a6-438d-bcc8-190599c183a6/o3_cua_system_card.pdf 	|
+| **May 16, 2025** 	| Addendum to o3 and o4-mini system card: Codex 	| https://openai.com/index/o3-o4-mini-codex-system-card-addendum/ 	| https://cdn.openai.com/pdf/8df7697b-c1b2-4222-be00-1fd3298f351d/codex_system_card.pdf 	|
+| **May 12, 2025** 	| Introducing HealthBench 	| https://openai.com/index/healthbench/ 	| https://cdn.openai.com/pdf/bd7a39d5-9e9f-47b3-903c-8b847ca650c7/healthbench_paper.pdf 	|
+| **April 16, 2025** 	| OpenAI o3 and o4-mini System Card 	| https://openai.com/index/o3-o4-mini-system-card/ 	|  	|
+| **April 15, 2025** 	| Our updated Preparedness Framework 	| https://openai.com/index/updating-our-preparedness-framework/ 	| https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf 	|
+| **April 14, 2025** 	| Introducing GPT-4.1 in the API 	| https://openai.com/index/gpt-4-1/ 	|  	|
+| **April 10, 2025** 	| BrowseComp: a benchmark for browsing agents 	| https://openai.com/index/browsecomp/ 	| https://arxiv.org/abs/2504.12516 	|
+| **April 2, 2025** 	| PaperBench: Evaluating AI’s Ability to Replicate AI Research 	| https://openai.com/index/paperbench/ 	| https://arxiv.org/abs/2504.01848 	|
+| **March 25, 2025** 	| Addendum to GPT-4o System Card: 4o image generation 	| https://openai.com/index/gpt-4o-image-generation-system-card-addendum/ 	| https://cdn.openai.com/11998be9-5319-4302-bfbf-1167e093f1fb/Native_Image_Generation_System_Card.pdf 	|
+| **March 21, 2025** 	| Early methods for studying affective use and emotional well-being on ChatGPT 	| https://openai.com/index/affective-use-study/ 	| https://cdn.openai.com/papers/15987609-5f71-433c-9972-e91131f399a1/openai-affective-use-study.pdf 	|
+| **March 10, 2025** 	| Detecting misbehavior in frontier reasoning models 	| https://openai.com/index/chain-of-thought-monitoring/ 	| https://arxiv.org/abs/2503.11926 	|
+| **February 27, 2025** 	| GPT-4.5 system card 	| https://openai.com/index/gpt-4-5-system-card/ 	| https://cdn.openai.com/gpt-4-5-system-card-2272025.pdf 	|
+| **February 25, 2025** 	| Deep research System Card 	| https://openai.com/index/deep-research-system-card/ 	|  	|
+| **February 18, 2025** 	| Introducing the SWE-Lancer benchmark 	| https://openai.com/index/swe-lancer/ 	| http://arxiv.org/abs/2502.12115 	|
+| **February 12, 2025** 	| Sharing the latest Model Spec 	| https://openai.com/index/sharing-the-latest-model-spec/ 	|  	|
+| **January 31, 2025** 	| OpenAI o3-mini System Card 	| https://openai.com/index/o3-mini-system-card/ 	| https://cdn.openai.com/o3-mini-system-card-feb10.pdf 	|
+| **January 23, 2025** 	| Operator System Card 	| https://openai.com/index/operator-system-card/ 	| https://cdn.openai.com/operator_system_card.pdf 	|
+| **January 22, 2025** 	| Trading Inference-Time Compute for Adversarial Robustness 	| https://openai.com/index/trading-inference-time-compute-for-adversarial-robustness/ 	| https://arxiv.org/abs/2501.18841 	|
+| **December 20, 2024** 	| Deliberative alignment: reasoning enables safer language models 	| https://openai.com/index/deliberative-alignment/ 	| https://arxiv.org/abs/2412.16339 	|
+| **December 9, 2024** 	| Sora System Card 	| https://openai.com/index/sora-system-card/ 	|  	|
+| **December 5, 2024** 	| OpenAI o1 System Card 	| https://openai.com/index/openai-o1-system-card/ 	| https://cdn.openai.com/o1-system-card-20241205.pdf 	|
+| **November 21, 2024** 	| Advancing red teaming with people and AI 	| https://openai.com/index/advancing-red-teaming-with-people-and-ai/ 	| https://cdn.openai.com/papers/openais-approach-to-external-red-teaming.pdf ; https://cdn.openai.com/papers/diverse-and-effective-red-teaming.pdf 	|
+| **October 30, 2024** 	| Introducing SimpleQA 	| https://openai.com/index/introducing-simpleqa/ 	| https://arxiv.org/abs/2411.04368 	|
+| **October 23, 2024** 	| Simplifying, stabilizing, and scaling continuous-time consistency models 	| https://openai.com/index/simplifying-stabilizing-and-scaling-continuous-time-consistency-models/ 	| https://arxiv.org/abs/2410.11081 	|
+| **October 15, 2024** 	| Evaluating fairness in ChatGPT 	| https://openai.com/index/evaluating-fairness-in-chatgpt/ 	| https://cdn.openai.com/papers/first-person-fairness-in-chatbots.pdf 	|
+| **October 10, 2024** 	| MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering 	| https://openai.com/index/mle-bench/ 	| https://arxiv.org/abs/2410.07095 	|
+| **September 12, 2024** 	| Learning to reason with LLMs 	| https://openai.com/index/learning-to-reason-with-llms/ 	|  	|
+| **August 13, 2024** 	| Introducing SWE-bench Verified 	| https://openai.com/index/introducing-swe-bench-verified/ 	|  	|
+| **August 8, 2024** 	| GPT-4o System Card 	| https://openai.com/index/gpt-4o-system-card/ 	| https://cdn.openai.com/gpt-4o-system-card.pdf 	|
+| **July 24, 2024** 	| Improving Model Safety Behavior with Rule-Based Rewards 	| https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards/ 	| https://cdn.openai.com/rule-based-rewards-for-language-model-safety.pdf 	|
+| **July 17, 2024** 	| Prover-Verifier Games improve legibility of language model outputs 	| https://openai.com/index/prover-verifier-games-improve-legibility/ 	| https://arxiv.org/abs/2407.13692 	|
+| **July 10, 2024** 	| OpenAI and Los Alamos National Laboratory announce bioscience research partnership 	| https://openai.com/index/openai-and-los-alamos-national-laboratory-work-together/ 	|  	|
+| **June 27, 2024** 	| Finding GPT-4’s mistakes with GPT-4 	| https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4/ 	| https://arxiv.org/abs/2407.00215 	|
+| **June 20, 2024** 	| Improved Techniques for Training Consistency Models 	| https://openai.com/index/improved-techniques-for-training-consistency-models/ 	| https://arxiv.org/abs/2310.14189 	|
+| **June 20, 2024** 	| Consistency Models 	| https://openai.com/index/consistency-models/ 	| https://arxiv.org/abs/2303.01469 	|
+| **June 20, 2024** 	| A Holistic Approach to Undesired Content Detection in the Real World 	| https://openai.com/index/a-holistic-approach-to-undesired-content-detection-in-the-real-world/ 	| https://arxiv.org/abs/2208.03274 	|
+| **June 6, 2024** 	| Extracting Concepts from GPT-4 	| https://openai.com/index/extracting-concepts-from-gpt-4/ 	| https://arxiv.org/abs/2406.04093 	|
+| **May 13, 2024** 	| Hello GPT-4o 	| https://openai.com/index/hello-gpt-4o/ 	|  	|
+| **May 8, 2024** 	| Introducing the Model Spec 	| https://openai.com/index/introducing-the-model-spec/ 	|  	|
+| **May 7, 2024** 	| Understanding the source of what we see and hear online 	| https://openai.com/index/understanding-the-source-of-what-we-see-and-hear-online/ 	|  	|
+| **April 19, 2024** 	| The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions 	| https://openai.com/index/the-instruction-hierarchy/ 	| https://arxiv.org/abs/2404.13208 	|
+| **February 15, 2024** 	| Video generation models as world simulators 	| https://openai.com/index/video-generation-models-as-world-simulators/ 	|  	|
+| **January 31, 2024** 	| Building an early warning system for LLM-aided biological threat creation 	| https://openai.com/index/building-an-early-warning-system-for-llm-aided-biological-threat-creation/ 	|  	|
+| **December 14, 2023** 	| Weak-to-strong generalization 	| https://openai.com/index/weak-to-strong-generalization/ 	| https://cdn.openai.com/papers/weak-to-strong-generalization.pdf 	|
+| **December 14, 2023** 	| Practices for Governing Agentic AI Systems 	| https://openai.com/index/practices-for-governing-agentic-ai-systems/ 	| https://cdn.openai.com/papers/practices-for-governing-agentic-ai-systems.pdf 	|
+| **October 3, 2023** 	| DALL·E 3 system card 	| https://openai.com/index/dall-e-3-system-card/ 	| https://cdn.openai.com/papers/DALL_E_3_System_Card.pdf 	|
+| **September 25, 2023** 	| GPT-4V(ision) system card 	| https://openai.com/index/gpt-4v-system-card/ 	| https://cdn.openai.com/papers/GPTV_System_Card.pdf 	|
+| **September 20, 2023** 	| DALL·E 3 	| https://openai.com/index/dall-e-3/ 	| https://cdn.openai.com/papers/dall-e-3.pdf 	|
+| **August 1, 2023** 	| Confidence-Building Measures for Artificial Intelligence: Workshop proceedings 	| https://openai.com/index/confidence-building-measures-for-artificial-intelligence/ 	| https://arxiv.org/abs/2308.00862 	|
+| **July 6, 2023** 	| Frontier AI regulation: Managing emerging risks to public safety 	| https://openai.com/index/frontier-ai-regulation/ 	| https://arxiv.org/abs/2307.03718 	|
+| **July 5, 2023** 	| Introducing Superalignment 	| https://openai.com/index/introducing-superalignment/ 	|  	|
+| **May 31, 2023** 	| Improving mathematical reasoning with process supervision 	| https://openai.com/index/improving-mathematical-reasoning-with-process-supervision/ 	| https://arxiv.org/abs/2305.20050 	|
+| **May 25, 2023** 	| Democratic inputs to AI 	| https://openai.com/index/democratic-inputs-to-ai/ 	|  	|
+| **May 9, 2023** 	| Language models can explain neurons in language models 	| https://openai.com/index/language-models-can-explain-neurons-in-language-models/ 	|  	|
 | **March 17, 2023** 	| GPTs are GPTs: An early look at the labor market impact potential of large language models 	| https://openai.com/research/gpts-are-gpts 	| https://arxiv.org/abs/2303.10130 	|
 | **March 14, 2023** 	| GPT-4 	| https://openai.com/research/gpt-4 	| https://arxiv.org/abs/2303.08774 	|
 | **January 11, 2023** 	| Forecasting potential misuses of language models for disinformation campaigns and how to reduce risk 	| https://openai.com/research/forecasting-misuse 	| https://arxiv.org/abs/2301.04246 	|
