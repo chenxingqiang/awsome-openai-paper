@@ -130,8 +130,19 @@ model_papers = pd.read_csv(path+'/openai_model_papers.csv')
 topic_papers = pd.read_csv(path+'/openai_topic_papers.csv')
 types_papers = pd.read_csv(path+'/openai_types_papers.csv')
 
+# Category files stop at the March 2023 classification. Compare that subset
+# only, so the master index added after that date is not drawn against empty series.
+classified_links = set()
+for frame in (author_papers, model_papers, topic_papers, types_papers):
+    classified_links.update(
+        frame["blog_link"].dropna().astype(str).str.rstrip("/")
+    )
+classified_papers = all_papers[
+    all_papers["blog_link"].astype(str).str.rstrip("/").isin(classified_links)
+]
+
 # extract the counts of papers by date for each dataframe
-all_counts = all_papers['date_published'].value_counts().sort_index()
+all_counts = classified_papers['date_published'].value_counts().sort_index()
 author_counts = author_papers['date_published'].value_counts().sort_index()
 model_counts = model_papers['date_published'].value_counts().sort_index()
 topic_counts = topic_papers['date_published'].value_counts().sort_index()
@@ -146,7 +157,7 @@ plt.plot(types_counts.index, types_counts.values, label='By Type')
 plt.legend()
 plt.xlabel('Date Published')
 plt.ylabel('Number of Papers')
-plt.title('OpenAI Papers Published Over Time')
+plt.title('OpenAI Papers Published Over Time (classified subset)')
 plt.show()
 
 # plot the counts by author

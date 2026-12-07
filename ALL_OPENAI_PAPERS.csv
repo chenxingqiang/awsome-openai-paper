@@ -8,7 +8,7 @@ Year,Title,Authors,Type,arXiv_ID,OpenAI_Link,Category,Parameters,Key_Contributio
 2022,Training Language Models to Follow Instructions with Human Feedback,Long Ouyang et al.,Research Paper,2203.02155,https://arxiv.org/abs/2203.02155,InstructGPT,1.3B,RLHF for instruction following (ChatGPT foundation)
 2022,Robust Speech Recognition via Large-Scale Weak Supervision,Alec Radford et al.,Research Paper,2212.04356,https://arxiv.org/abs/2212.04356,Whisper,1.5B,Multilingual speech recognition model
 2023,GPT-4 Technical Report,OpenAI,Technical Report,2303.08774,https://arxiv.org/abs/2303.08774,GPT-4,,Multimodal large language model
-2023,DALL-E 3 System Card,OpenAI,System Card,,https://cdn.openai.com/dall-e-3-system-card.pdf,DALL-E 3,,Enhanced text-to-image generation with safety measures
+2023,DALL-E 3 System Card,OpenAI,System Card,,https://cdn.openai.com/papers/DALL_E_3_System_Card.pdf,DALL-E 3,,Enhanced text-to-image generation with safety measures
 2023,GPT-4V(ision) System Card,OpenAI,System Card,,https://cdn.openai.com/gpt-4v-system-card.pdf,GPT-4V,,Vision capabilities for GPT-4
 2024,GPT-4o System Card,OpenAI,System Card,2410.21276,https://arxiv.org/abs/2410.21276,GPT-4o,,Native multimodal text-image-audio model
 2024,OpenAI o1 System Card,OpenAI,System Card,2412.16720,https://arxiv.org/abs/2412.16720,o1,,Reasoning-focused model with chain-of-thought
@@ -20,7 +20,6 @@ Year,Title,Authors,Type,arXiv_ID,OpenAI_Link,Category,Parameters,Key_Contributio
 2023,Frontier AI regulation: Managing emerging risks to public safety,OpenAI,Research Paper,2307.03718,https://arxiv.org/abs/2307.03718,publication,,
 2023,Confidence-Building Measures for Artificial Intelligence: Workshop proceedings,OpenAI,Research Paper,2308.00862,https://arxiv.org/abs/2308.00862,conclusion,,
 2023,DALL·E 3,OpenAI,Technical Report,,https://cdn.openai.com/papers/dall-e-3.pdf,research,,"Text-to-image model that follows nuanced prompts. The current page no longer shows a date; September 20, 2023 is the announcement date reported concurrently..."
-2023,DALL·E 3 system card,OpenAI,System Card,,https://cdn.openai.com/papers/DALL_E_3_System_Card.pdf,release,,
 2023,Weak-to-strong generalization,OpenAI,Technical Report,,https://cdn.openai.com/papers/weak-to-strong-generalization.pdf,safety,,"We present a new research direction for superalignment, together with promising initial results: can we leverage the generalization properties of deep learni..."
 2023,Practices for Governing Agentic AI Systems,OpenAI,Technical Report,,https://cdn.openai.com/papers/practices-for-governing-agentic-ai-systems.pdf,publication,,
 2024,The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions,OpenAI,Research Paper,2404.13208,https://arxiv.org/abs/2404.13208,publication,,"Today's LLMs are susceptible to prompt injections, jailbreaks, and other attacks that allow adversaries to overwrite a model's original instructions with the..."
