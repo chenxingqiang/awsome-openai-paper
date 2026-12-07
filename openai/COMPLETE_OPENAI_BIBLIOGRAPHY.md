@@ -128,7 +128,7 @@ This document provides a comprehensive catalog of all OpenAI research papers, te
 
 ## Papers added for 2023–2026
 
-The research index after March 17, 2023 is in `README.md`, `LATEST_OPENAI_PAPERS.md`, and `openai/data/openai_all_papers.csv`. Counts below are posts added from the OpenAI research index on December 7, 2026. Posts with a separate paper are those whose page links an arXiv abstract or a PDF.
+The research index after March 17, 2023 is in `openai/README.md`, `openai/LATEST_OPENAI_PAPERS.md`, and `openai/data/openai_all_papers.csv`. Counts below are posts added from the OpenAI research index on December 7, 2026. Posts with a separate paper are those whose page links an arXiv abstract or a PDF.
 
 | Year | Research-index posts added | Of which link a paper or system-card PDF |
 |------|----------------------------|------------------------------------------|
