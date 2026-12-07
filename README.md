@@ -17,10 +17,9 @@ If you only want OpenAI entries that link a paper, open [openai/LATEST_OPENAI_PA
 ## Where things live
 
 ```
-openai/           research index, category tables, and charts
-anthropic/        research posts and system cards
-deepseek/         papers and the repositories that ship them
-paper_with_code/  older helper scripts
+openai/      research index and the full spreadsheet
+anthropic/   research posts and system cards
+deepseek/    papers and the repositories that ship them
 ```
 
 ## How a link earns its place
