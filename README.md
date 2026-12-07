@@ -1,6 +1,6 @@
 # Papers from OpenAI, Anthropic, and DeepSeek
 
-A checked reading list for three labs that publish faster than most of us can read. Every row comes from the lab's own research page, a system card, or an official repository that names the arXiv paper. Nothing here is filled in from memory.
+A checked reading list for three labs that publish faster than most of us can read. Every row comes from a lab research page, a system card, an official repository, or an arXiv record that lists DeepSeek-AI as an author. Nothing here is filled in from memory.
 
 Last checked: December 7, 2026.
 
@@ -25,7 +25,7 @@ paper_with_code/  older helper scripts
 
 ## How a link earns its place
 
-`paper_link` is deliberately narrow. It is the “Read the paper” button on the post, or the arXiv URL an official repository calls the paper. Citations inside the article stay in the article. When one post points at two PDFs, both links share the cell, separated by `;`.
+`paper_link` is deliberately narrow. It is the “Read the paper” button on the post, the arXiv URL an official repository or a DeepSeek-AI author listing names, or, for an Anthropic system card, the card page or PDF itself. Citations inside an article stay in the article. When one post points at two PDFs, both links share the cell, separated by `;`.
 
 - **OpenAI.** Posts after March 17, 2023 come from the [research index](https://openai.com/research/index/). Publication, research, science, and milestone posts are listed even when they have no separate PDF, including product announcements the lab filed there. Safety and release posts appear only when they link a paper or a system card.
 - **Anthropic.** Research posts come from [anthropic.com/research](https://www.anthropic.com/research). System cards come from the [system card index](https://www.anthropic.com/system-cards). A card dated only by month stays dated by month.
