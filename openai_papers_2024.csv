@@ -1,11 +1,17 @@
 date_published,types,blog_name,blog_link,paper_link
-2024-12-20,system-card,OpenAI o3 System Card,https://openai.com/index/introducing-o3/,https://openai.com/research/o3-system-card
-2024-09-12,system-card,OpenAI o1 System Card,https://openai.com/index/introducing-openai-o1-preview/,https://arxiv.org/abs/2412.16720
-2024-10-15,system-card,GPT-4o System Card,https://openai.com/index/hello-gpt-4o/,https://arxiv.org/abs/2410.21276
-2024-02-15,technical-report,Sora: Video Generation Models,https://openai.com/sora,https://openai.com/research/video-generation-models
-2024-05-13,announcement,GPT-4o Launch,https://openai.com/index/hello-gpt-4o/,https://openai.com/research/gpt-4o
-2023-11-06,release,Whisper v3,https://openai.com/index/whisper/,https://github.com/openai/whisper
-2023-10-03,system-card,DALL-E 3 System Card,https://openai.com/dall-e-3,https://cdn.openai.com/dall-e-3-system-card.pdf
-2024-12-01,research,Deliberative Alignment in LLMs,https://openai.com/research/deliberative-alignment,https://openai.com/research/deliberative-alignment
-2024-11-15,research,Scaling Laws for Reasoning Models,https://openai.com/research/scaling-laws-reasoning,https://arxiv.org/abs/2411.XXXX
-2024-10-30,research,Multimodal Capabilities Analysis,https://openai.com/research/multimodal-analysis,https://openai.com/research/multimodal-analysis
+2024-12-20,research-paper,Deliberative alignment: reasoning enables safer language models,https://openai.com/index/deliberative-alignment/,https://arxiv.org/abs/2412.16339
+2024-12-05,system-card,OpenAI o1 System Card,https://openai.com/index/openai-o1-system-card/,https://cdn.openai.com/o1-system-card-20241205.pdf
+2024-11-21,research-paper,Advancing red teaming with people and AI,https://openai.com/index/advancing-red-teaming-with-people-and-ai/,https://cdn.openai.com/papers/openais-approach-to-external-red-teaming.pdf
+2024-10-30,research-paper,Introducing SimpleQA,https://openai.com/index/introducing-simpleqa/,https://arxiv.org/abs/2411.04368
+2024-10-23,research-paper,"Simplifying, stabilizing, and scaling continuous-time consistency models",https://openai.com/index/simplifying-stabilizing-and-scaling-continuous-time-consistency-models/,https://arxiv.org/abs/2410.11081
+2024-10-15,research-paper,Evaluating fairness in ChatGPT,https://openai.com/index/evaluating-fairness-in-chatgpt/,https://cdn.openai.com/papers/first-person-fairness-in-chatbots.pdf
+2024-10-10,research-paper,MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering,https://openai.com/index/mle-bench/,https://arxiv.org/abs/2410.07095
+2024-08-08,system-card,GPT-4o System Card,https://openai.com/index/gpt-4o-system-card/,https://cdn.openai.com/gpt-4o-system-card.pdf
+2024-07-24,research-paper,Improving Model Safety Behavior with Rule-Based Rewards,https://openai.com/index/improving-model-safety-behavior-with-rule-based-rewards/,https://cdn.openai.com/rule-based-rewards-for-language-model-safety.pdf
+2024-07-17,research-paper,Prover-Verifier Games improve legibility of language model outputs,https://openai.com/index/prover-verifier-games-improve-legibility/,https://arxiv.org/abs/2407.13692
+2024-06-27,research-paper,Finding GPT-4’s mistakes with GPT-4,https://openai.com/index/finding-gpt4s-mistakes-with-gpt-4/,https://arxiv.org/abs/2407.00215
+2024-06-20,research-paper,Improved Techniques for Training Consistency Models,https://openai.com/index/improved-techniques-for-training-consistency-models/,https://arxiv.org/abs/2310.14189
+2024-06-20,research-paper,Consistency Models,https://openai.com/index/consistency-models/,https://arxiv.org/abs/2303.01469
+2024-06-20,research-paper,A Holistic Approach to Undesired Content Detection in the Real World,https://openai.com/index/a-holistic-approach-to-undesired-content-detection-in-the-real-world/,https://arxiv.org/abs/2208.03274
+2024-06-06,research-paper,Extracting Concepts from GPT-4,https://openai.com/index/extracting-concepts-from-gpt-4/,https://arxiv.org/abs/2406.04093
+2024-04-19,research-paper,The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions,https://openai.com/index/the-instruction-hierarchy/,https://arxiv.org/abs/2404.13208
